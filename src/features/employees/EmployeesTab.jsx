@@ -37,7 +37,6 @@ export function EmployeesTab({ employees, isSubmitting, onDelete, onSave }) {
       <div className="directory-table-card">
         <div className="directory-table-card__topline">
           <span>{t("employees.count", { count: employees.length })}</span>
-          <span className="directory-table-card__hint">{t("employees.demoImages")}</span>
         </div>
         <div className="table-scroll">
           <table className="directory-table">
